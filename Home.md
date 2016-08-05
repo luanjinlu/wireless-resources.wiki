@@ -6,3 +6,7 @@ Welcome to the wireless-resources wiki!
 [mac80211 docments](https://www.kernel.org/doc/htmldocs/80211/)
 
 [mac80211.h](http://lxr.free-electrons.com/source/include/net/mac80211.h)
+
+[kernel patch and contact list](https://patchwork.kernel.org/)
+
+[ath10k driver mail-list](https://patchwork.kernel.org/project/ath10k/list/)

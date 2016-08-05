@@ -12,3 +12,4 @@ Welcome to the wireless-resources wiki!
 [ath10k driver mail-list](https://patchwork.kernel.org/project/ath10k/list/)
 
 [wml8k mail-list](http://marc.info/?l=linux-wireless&s=mwl8k)
+[kernel mail-list](http://vger.kernel.org/vger-lists.html#linux-edac)

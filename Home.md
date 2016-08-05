@@ -10,3 +10,5 @@ Welcome to the wireless-resources wiki!
 [kernel patch and contact list](https://patchwork.kernel.org/)
 
 [ath10k driver mail-list](https://patchwork.kernel.org/project/ath10k/list/)
+
+[wml8k mail-list](http://marc.info/?l=linux-wireless&s=mwl8k)
